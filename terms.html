@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terms of Service — Youtube Dilly</title>
+  <meta name="description" content="Terms of Service for Youtube Dilly, an automated video archive and YouTube uploader for Signal Films.">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f7f8fa;
+      --border: #e2e6ec;
+      --text: #171b21;
+      --muted: #525d6d;
+      --accent: #1d4ed8;
+      --accent-hover: #1e40af;
+      --radius: 10px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1318;
+        --surface: #161c24;
+        --border: #26303d;
+        --text: #edf1f7;
+        --muted: #9aa7b8;
+        --accent: #60a5fa;
+        --accent-hover: #93c5fd;
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { color: var(--accent-hover); text-decoration: underline; }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 16px 0;
+    }
+    .brand {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+    .brand:hover { text-decoration: none; color: var(--accent); }
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      font-size: 0.95rem;
+    }
+    .nav-links a { color: var(--muted); }
+    .nav-links a[aria-current="page"] {
+      color: var(--text);
+      font-weight: 600;
+    }
+    main { padding: 44px 0 64px; }
+    h1 {
+      font-size: clamp(1.75rem, 3.5vw, 2.25rem);
+      line-height: 1.2;
+      margin: 0 0 8px;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin: 0 0 30px;
+    }
+    h2 {
+      font-size: 1.25rem;
+      margin: 32px 0 12px;
+      letter-spacing: -0.01em;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    p { margin: 0 0 14px; }
+    ul {
+      padding-left: 20px;
+      margin: 0 0 16px;
+    }
+    li { margin: 7px 0; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 40px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px 24px;
+      align-items: center;
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="./">Youtube Dilly</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="./">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html" aria-current="page">Terms of Service</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>Terms of Service</h1>
+    <p class="meta">Application: <strong>Youtube Dilly</strong> &middot; Effective Date: December 4, 2026</p>
+
+    <p>
+      By authorizing or using <strong>Youtube Dilly</strong> ("the Application"), you agree to these
+      Terms of Service. If you do not agree to these terms, do not authorize or use the Application.
+    </p>
+
+    <h2>1. Description of Service</h2>
+    <p>
+      Youtube Dilly is a personal video archiving and YouTube upload utility created for the Signal Films
+      project. It enables an authorized channel owner to upload their own video files to YouTube via the
+      YouTube Data API v3 and, when invoked locally, update the privacy visibility of videos uploaded by
+      the Application.
+    </p>
+
+    <h2>2. YouTube and Google Terms</h2>
+    <p>
+      Youtube Dilly uses YouTube API Services. By using the Application, you also agree to be bound by
+      the
+      <a href="https://www.youtube.com/t/terms" rel="noopener noreferrer" target="_blank">YouTube Terms of Service</a>
+      and the
+      <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>.
+    </p>
+
+    <h2>3. User Responsibilities</h2>
+    <ul>
+      <li>
+        You must own or hold all necessary rights to every video file you upload through the Application.
+      </li>
+      <li>
+        You are responsible for keeping your OAuth client credentials, refresh tokens, and private
+        storage secrets secure.
+      </li>
+      <li>
+        You agree to comply with all applicable YouTube Community Guidelines, spam policies, API quota
+        limits, and channel upload limits.
+      </li>
+    </ul>
+
+    <h2>4. Privacy</h2>
+    <p>
+      Our handling of Google OAuth tokens and YouTube API data is governed by the
+      <a href="privacy.html">Youtube Dilly Privacy Policy</a>. You can revoke the Application's access to
+      your Google Account at any time at
+      <a href="https://myaccount.google.com/permissions" rel="noopener noreferrer" target="_blank">https://myaccount.google.com/permissions</a>.
+    </p>
+
+    <h2>5. Disclaimer of Warranties and Limitation of Liability</h2>
+    <p>
+      Youtube Dilly is provided on an <strong>"AS IS"</strong> and <strong>"AS AVAILABLE"</strong> basis
+      without warranties of any kind, express or implied, including fitness for a particular purpose,
+      uninterrupted availability, or error-free operation. To the fullest extent permitted by law, the
+      operator and developer shall not be liable for any indirect, incidental, special, or consequential
+      damages, including lost uploads, API quota exhaustion, or service interruptions arising from use of
+      the Application.
+    </p>
+
+    <h2>6. Modifications and Termination</h2>
+    <p>
+      The Application and these Terms of Service may be modified or discontinued at any time without
+      prior notice. Updated terms take effect when posted on this page.
+    </p>
+
+    <h2>7. Contact</h2>
+    <p>
+      For questions regarding these Terms of Service, contact
+      <a href="mailto:hampsterdeadbecausemicrowave@gmail.com">hampsterdeadbecausemicrowave@gmail.com</a>
+      (or developer contact <a href="mailto:rosyisblack33@gmail.com">rosyisblack33@gmail.com</a>).
+    </p>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div>&copy; 2026 Youtube Dilly (Signal Films)</div>
+      <div class="footer-links">
+        <a href="./">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="mailto:hampsterdeadbecausemicrowave@gmail.com">Contact</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
